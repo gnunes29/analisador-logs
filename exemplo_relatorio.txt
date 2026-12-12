@@ -1,0 +1,23 @@
+Relatorio de seguranca
+==============================
+Tentativas falhadas: 18
+Logins com sucesso: 3
+
+Top IPs atacantes
+  61.177.173.22: 7 ataques
+  193.168.1.45: 6 ataques
+  222.186.42.7: 3 ataques
+  45.148.10.3: 2 ataques
+
+Utilizadores mais visados
+  root: 11 tentativas
+  admin: 2 tentativas
+  guest: 1 tentativas
+  test: 1 tentativas
+  oracle: 1 tentativas
+  ubuntu: 1 tentativas
+  pi: 1 tentativas
+
+Possivel brute-force (mais de 5 tentativas)
+  61.177.173.22: 7 tentativas
+  193.168.1.45: 6 tentativas
