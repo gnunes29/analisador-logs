@@ -66,4 +66,10 @@ print(texto)
 with open("relatorio.txt", "w") as r:
     r.write(texto + "\n")
 
+with open("bloquear.txt", "w") as b:
+    for ip in top:
+        if ips.count(ip) > limite:
+            b.write(ip + "\n")
+
 print("\nRelatorio guardado em relatorio.txt")
+print("IPs a bloquear guardados em bloquear.txt")

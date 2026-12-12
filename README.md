@@ -8,7 +8,8 @@ Ferramenta em Python que analisa um ficheiro auth.log e deteta tentativas de bru
 - Mostra o top de IPs atacantes e os utilizadores mais visados
 - Deteta brute-force: IPs acima de um limite escolhido pelo utilizador
 - Gera um relatorio em relatorio.txt
-- Mostra os ataques por hora do dia (extra)
+- Mostra os ataques por hora do dia
+- Gerar bloquear.txt com os IPs acima do limite
 
 ## Como correr
     python3 analisador.py
