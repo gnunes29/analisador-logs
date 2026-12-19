@@ -3,7 +3,7 @@
 Ferramenta em Python que analisa um ficheiro auth.log e deteta tentativas de brute-force por SSH.
 
 ## O que faz
-- Le um log de autenticacao indicado pelo utilizador
+- Lê um log de autenticação indicado pelo utilizador
 - Conta logins falhados e com sucesso
 - Mostra o top de IPs atacantes e os utilizadores mais visados
 - Deteta brute-force: IPs acima de um limite escolhido pelo utilizador
